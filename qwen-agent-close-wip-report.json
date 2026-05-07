@@ -1,0 +1,79 @@
+{
+  "repository_name": "QwenLM/Qwen-Agent",
+  "closed_wip_issue_count": 2,
+  "analysis_timestamp": "2025-07-15",
+  "repository_metadata": {
+    "description": "Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.",
+    "language": "Python",
+    "stars": 16263,
+    "forks": 1596,
+    "license": "Apache-2.0",
+    "url": "https://github.com/QwenLM/Qwen-Agent"
+  },
+  "closed_wip_issues": [
+    {
+      "number": 102,
+      "title": "qwen-agent支持连接数据库，对表格进行数据分析么？",
+      "title_en": "Does qwen-agent support connecting to databases for table data analysis?",
+      "state": "closed",
+      "author": "cheng18175030250",
+      "assignee": "tuhahaha",
+      "labels": ["Work in Progress"],
+      "comments_count": 11,
+      "created_at": "2024-03-27T09:05:35Z",
+      "closed_at": "2024-04-08T06:54:22Z",
+      "resolution_time_days": 12,
+      "url": "https://github.com/QwenLM/Qwen-Agent/issues/102",
+      "closed_by": "cheng18175030250",
+      "state_reason": "completed"
+    },
+    {
+      "number": 216,
+      "title": "开源的qwen模型是否支持function call",
+      "title_en": "Does the open-source Qwen model support function calling?",
+      "state": "closed",
+      "author": "robin-xl",
+      "assignee": null,
+      "labels": ["Work in Progress"],
+      "comments_count": 10,
+      "created_at": "2024-06-24T02:56:24Z",
+      "closed_at": "2024-06-29T14:31:00Z",
+      "resolution_time_days": 5,
+      "url": "https://github.com/QwenLM/Qwen-Agent/issues/216",
+      "closed_by": "robin-xl",
+      "state_reason": "completed"
+    }
+  ],
+  "analysis": {
+    "total_closed_wip_issues": 2,
+    "average_resolution_time_days": 8.5,
+    "total_community_comments": 21,
+    "unique_contributors": 3,
+    "contributors": [
+      {"username": "cheng18175030250", "role": "issue_author"},
+      {"username": "robin-xl", "role": "issue_author"},
+      {"username": "tuhahaha", "role": "assignee"}
+    ],
+    "resolution_pattern": "Both issues were closed by their original authors, indicating community-driven self-resolution and active maintainer engagement.",
+    "feature_themes": [
+      "database connectivity and data analysis",
+      "function calling support for open-source models"
+    ],
+    "label_definition": {
+      "name": "Work in Progress",
+      "color": "A63685",
+      "description": "Tracks features and capabilities evolving from conception through collaborative development to completion"
+    }
+  },
+  "verification": {
+    "search_methods_used": [
+      "list_issues with labels=['Work in Progress'], state='closed'",
+      "search_issues with label:'Work in Progress' is:closed",
+      "list_issues with labels=['WIP'], state='closed'",
+      "Case-insensitive label variants tested"
+    ],
+    "pagination_verified": true,
+    "result_consistency": "All search methods returned identical results: exactly 2 closed WIP issues",
+    "data_confidence": "HIGH — exhaustive multi-method search with pagination verification across 2 pages"
+  }
+}
